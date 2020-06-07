@@ -9,7 +9,7 @@
 4. Create a new branch from Visual Studio. 
 Name the new branch as the format of "Story#_StorySubject". For example, if you work on the user story "118 Invoice Number Format", you can name the new branch as "Story118_Invoice_Number_Format".
 
-  ![image](images/Commit_changes.PNG)
+  ![image](Commit_changes.PNG)
  
   - Your active branch will be displayed in right bottom corner (Highlighted in yellow):
   ![Current_branch.PNG](/.attachments/Current_branch-99d2e038-68cd-4ba9-a1d5-31ef3111e74c.PNG)
