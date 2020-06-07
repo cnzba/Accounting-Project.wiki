@@ -9,7 +9,7 @@
 4. Create a new branch from Visual Studio. 
 Name the new branch as the format of "Story#_StorySubject". For example, if you work on the user story "118 Invoice Number Format", you can name the new branch as "Story118_Invoice_Number_Format".
 
-  ![image](https://github.com/cnzba/Accounting-Project/wiki/images/Commit_changes.PNG)
+  ![](/images/Commit_changes.PNG)
  
   - Your active branch will be displayed in right bottom corner (Highlighted in yellow):
   ![Current_branch.PNG](/.attachments/Current_branch-99d2e038-68cd-4ba9-a1d5-31ef3111e74c.PNG)
@@ -17,7 +17,7 @@ Name the new branch as the format of "Story#_StorySubject". For example, if you 
 5. Once you are done with changes you can commit your local changes to the created new branch.
    - Make sure you give a proper comment regardrding your commit.
 
-     ![Commit_changes.PNG](/.attachments/Commit_changes-1b0a9f1f-72bc-41f9-aeb2-71e6286fb0b6.PNG)
+     ![Commit_changes.PNG](Commit_changes.PNG)
 6. Click on sync to make the changes available to others.
 
     ![Sync.PNG](/.attachments/Sync-2a79a7a7-b992-486c-86cb-dfb8bceceaf9.PNG)
