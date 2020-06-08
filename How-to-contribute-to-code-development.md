@@ -13,7 +13,7 @@ Name the new branch as the format of "Story#_StorySubject". For example, if you 
      [[/Images/Step4.PNG]]
  
   - Your active branch will be displayed in right bottom corner (Highlighted in yellow):
-  ![Current_branch.PNG](/.attachments/Current_branch-99d2e038-68cd-4ba9-a1d5-31ef3111e74c.PNG)
+  [[/Images/Current_branch.PNG]]
   - You can switch to different branches from here.
 5. Once you are done with changes you can commit your local changes to the created new branch.
    - Make sure you give a proper comment regardrding your commit.
